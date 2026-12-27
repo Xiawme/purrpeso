@@ -1,5 +1,5 @@
 {
-  const REPO = 'Ryzzz44/purrpeso';
+  const REPO = 'Xiawme/purrpeso';
   const all = (q) => document.querySelectorAll(q);
   const $ = (id) => document.getElementById(id);
   const put = (key, text) => all(`[data-${key}]`).forEach((e) => { e.textContent = text; });
@@ -66,7 +66,7 @@
         const bits = new Uint8Array(await crypto.subtle.digest('SHA-256', await file.arrayBuffer()));
         const print = [...bits].map((n) => n.toString(16).padStart(2, '0')).join('');
         const version = document.querySelector('[data-version]').textContent;
-        if (print === newestFile) say('good', `Yes. This is the real PurrPeso ${version}, exactly as Ryzzz44 published it.`);
+        if (print === newestFile) say('good', `Yes. This is the real PurrPeso ${version}, exactly as Xiawme published it.`);
         else say('bad', `This is not PurrPeso ${version}. It may be an older version, an unfinished download or a changed file. Don't install it. Delete it and download PurrPeso from this page.`);
       } catch { say('bad', 'The browser couldn\'t read this file. Download it again, then try once more.'); }
       e.target.value = '';

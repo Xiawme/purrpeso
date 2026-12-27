@@ -8,15 +8,15 @@
 </p>
 
 <p align="center">
-  <a href="https://ryzzz44.github.io/purrpeso/"><img src=".github/readme/download.png" alt="Download for Android" height="68"></a>
+  <a href="https://xiawme.github.io/purrpeso/"><img src=".github/readme/download.png" alt="Download for Android" height="68"></a>
 </p>
 
 <p align="center">
-  See the trailer and download the app at <a href="https://ryzzz44.github.io/purrpeso/"><b>ryzzz44.github.io/purrpeso</b></a>
+  See the trailer and download the app at <a href="https://xiawme.github.io/purrpeso/"><b>xiawme.github.io/purrpeso</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ryzzz44/purrpeso/releases/latest"><img src="https://img.shields.io/github/v/release/Ryzzz44/purrpeso?style=flat-square&label=version&labelColor=45302e&color=4b6b50" alt="Newest version"></a>
+  <a href="https://github.com/Xiawme/purrpeso/releases/latest"><img src="https://img.shields.io/github/v/release/Xiawme/purrpeso?style=flat-square&label=version&labelColor=45302e&color=4b6b50" alt="Newest version"></a>
   <img src="https://img.shields.io/badge/Android-8%20or%20newer-4b6b50?style=flat-square&labelColor=45302e" alt="Android 8 or newer">
   <img src="https://img.shields.io/badge/price-free%2C%20no%20ads-4b6b50?style=flat-square&labelColor=45302e" alt="Free, no ads">
 </p>
@@ -60,7 +60,7 @@ There is also a money converter that works offline with the last saved rates, a 
 
 ## Install
 
-1. On your Android phone, open the [download page](https://ryzzz44.github.io/purrpeso/) and tap **Download for Android**. If your browser asks, choose **Download anyway**.
+1. On your Android phone, open the [download page](https://xiawme.github.io/purrpeso/) and tap **Download for Android**. If your browser asks, choose **Download anyway**.
 2. Open the file. The first time, Android asks you to allow apps from your browser. Tap **Settings**, turn on **Allow from this source**, then go back.
 3. Tap **Install**, then **Open**. Lumi is asleep, so wake him up.
 
@@ -69,7 +69,7 @@ There is also a money converter that works offline with the last saved rates, a 
 
 ## Updates
 
-PurrPeso tells you when a new version is ready. Press **Update** in the app, and Android asks you to confirm. Your records stay. What changed in each version is on the [releases page](https://github.com/Ryzzz44/purrpeso/releases).
+PurrPeso tells you when a new version is ready. Press **Update** in the app, and Android asks you to confirm. Your records stay. What changed in each version is on the [releases page](https://github.com/Xiawme/purrpeso/releases).
 
 ## Your data
 
